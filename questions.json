@@ -1,0 +1,267 @@
+{
+  "heading": "SE6Classification Of Triangles",
+  "topics": [
+    {
+        "heading": "Classification Of Triangles",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": ["Find the measure of x and y in the figure given below."],
+    "options": [
+      { "text": "82°, 16°" },
+      { "text": "81°, 18°" },
+      { "text": "30°, 31°" },
+      { "text": "81°, 23°" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/10.png"
+  },
+  {
+    "questionNo": 2,
+    "question": ["Find the measure of x and y in the figure given below."],
+    "options": [
+      { "text": "180, 20°" },
+      { "text": "81°, 18°" },
+      { "text": "79°, 19°" },
+      { "text": "80°, 20°" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/11.png"
+  },
+  {
+    "questionNo": 3,
+    "question": ["Determine the measure of angle x in the given figure."],
+    "options": [
+      { "text": "26°" },
+      { "text": "30°" },
+      { "text": "42°" },
+      { "text": "55°" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/12.png"
+  },
+  {
+    "questionNo": 4,
+    "question": ["Determine the measure of angle x in the given figure."],
+    "options": [
+      { "text": "24°" },
+      { "text": "36°" },
+      { "text": "40°" },
+      { "text": "44°" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/13.png"
+  },
+  {
+    "questionNo": 5,
+    "question": ["Determine the measure of angle x in the given rectangular figure."],
+    "options": [
+      { "text": "120°" },
+      { "text": "170°" },
+      { "text": "90°" },
+      { "text": "110°" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/14.png"
+  },
+  {
+    "questionNo": 6,
+    "question": ["Determine the measure of angle y in the given regular figure."],
+    "options": [
+      { "text": "120°" },
+      { "text": "100°" },
+      { "text": "70°" },
+      { "text": "60°" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/15.png"
+  },
+  {
+    "questionNo": 7,
+    "question": ["Find the value of x in the given regular polygon."],
+    "options": [
+      { "text": "35°" },
+      { "text": "36°" },
+      { "text": "25°" },
+      { "text": "26°" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/17.png"
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "A triangle has the following properties:",
+      "<br>One of its angles is 90°.",
+      "<br>No two sides are equal in length.",
+      "<br>What type of triangle is it?"
+    ],
+    "options": [
+      { "text": "Right Scalene Triangle" },
+      { "text": "Isosceles Triangle" },
+      { "text": "Acute Triangle" },
+      { "text": "Scalene Obtuse Triangle" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "If the sides of a triangle are 5 cm, 12 cm, and 13 cm, then the largest angle is opposite to which side?"
+    ],
+    "options": [
+      { "text": "15cm" },
+      { "text": "5cm" },
+      { "text": "12cm" },
+      { "text": "13cm" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "Can the exterior angle of a triangle at some vertex be smaller than an interior angle at the same vertex?"
+    ],
+    "options": [
+      { "text": "Yes, sometimes" },
+      { "text": "No" },
+      { "text": "Yes, always" },
+      { "text": "None of these" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": ["Can a triangle be obtuse and right-angled at the same time?"],
+    "options": [
+      { "text": "Only when the third angle is acute" },
+      { "text": "Only when the third angle is strictly less than 20 degrees" },
+      { "text": "Never" },
+      { "text": "Yes" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "If the sides of a triangle are a=5 cm, b=4.5 cm and c=4 cm, the smallest angle will be opposite to which side?"
+    ],
+    "options": [
+      { "text": "Side a" },
+      { "text": "Side b" },
+      { "text": "Side c" },
+      { "text": "None of these" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "If each side of a triangle is halved then which of the following is true:"
+    ],
+    "options": [
+      { "text": "It remains a triangle" },
+      { "text": "It becomes square" },
+      { "text": "It becomes equilateral triangle" },
+      { "text": "None of these" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": ["Recognise the type of polygon given below."],
+    "options": [
+      { "text": "Right triangle" },
+      { "text": "Isosceles triangle" },
+      { "text": "Obtuse triangle" },
+      { "text": "Equiangular triangle" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/18.png"
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "A triangle has angles measuring 120°, 30°, and 30°. What is the type of this triangle?"
+    ],
+    "options": [
+      { "text": "Scalene triangle" },
+      { "text": "Acute triangle" },
+      { "text": "Isosceles triangle" },
+      { "text": "Right triangle" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      "Which of the following triangles always has an angle greater than 90°?"
+    ],
+    "options": [
+      { "text": "Scalene triangle" },
+      { "text": "Equilateral triangle" },
+      { "text": "Acute triangle" },
+      { "text": "Obtuse triangle" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 17,
+    "question": [
+      "In a triangle, the ratio of the three angles is 3:4:5. What is the measure of the largest angle?"
+    ],
+    "options": [
+      { "text": "75°" },
+      { "text": "85°" },
+      { "text": "90°" },
+      { "text": "100°" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": [
+      "A triangle has angles measuring 100°, 40°, and 40°. What is the type of this triangle?"
+    ],
+    "options": [
+      { "text": "Scalene Obtuse" },
+      { "text": "Isosceles Obtuse" },
+      { "text": "Isosceles only" },
+      { "text": "Right" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": [
+      "If the angles of a triangle are in the ratio 2:1:3, then the triangle is"
+    ],
+    "options": [
+      { "text": "Scalene only" },
+      { "text": "Right only" },
+      { "text": "Acute" },
+      { "text": "Scalene Right" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 20,
+    "question": [
+      "If the angles of a triangle are in the ratio 2:2:1, then the triangle is:"
+    ],
+    "options": [
+      { "text": "Scalene" },
+      { "text": "Isosceles acute" },
+      { "text": "Isosceles only" },
+      { "text": "Acute only" }
+    ],
+    "answer": 1
+  }
+]
+
+
+
+
+      }
+  ]
+}
